@@ -1,0 +1,169 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050510;
+color:white;
+overflow-x:hidden;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+header{
+position:fixed;
+width:100%;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+padding:15px 50px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav li{ margin-left:20px; }
+
+nav a{ color:white; text-decoration:none; }
+
+.logo{
+font-family:'Orbitron';
+font-weight:600;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:3rem;
+font-family:'Orbitron';
+animation:glow 2s infinite alternate;
+}
+
+.hero button{
+margin-top:20px;
+padding:12px 25px;
+background:#00f0ff;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+section{ padding:120px 10%; }
+
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border-radius:12px;
+}
+
+.skill-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+gap:15px;
+}
+
+.skill-grid div{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:12px;
+text-align:center;
+transition:0.4s;
+}
+
+.skill-grid i{
+font-size:40px;
+display:block;
+margin-bottom:10px;
+color:#00f0ff;
+}
+
+.skill-grid div:hover{
+transform:translateY(-10px) scale(1.03);
+background:rgba(0,240,255,0.15);
+}
+
+.bar{
+background:#222;
+height:12px;
+border-radius:10px;
+overflow:hidden;
+margin-bottom:15px;
+}
+
+.bar div{
+height:100%;
+background:#00f0ff;
+animation:growBar 2s ease-out;
+}
+
+.pipeline{
+display:flex;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.pipeline div{
+flex:1;
+margin:10px;
+padding:20px;
+background:rgba(255,255,255,0.08);
+border-radius:10px;
+text-align:center;
+animation:pipelineFlow 3s infinite;
+}
+
+.project-card{
+background:rgba(255,255,255,0.08);
+padding:20px;
+margin-top:15px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:scale(1.02);
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#000;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px #00f0ff;}
+to{ text-shadow:0 0 30px #00f0ff;}
+}
+
+@keyframes growBar{
+from{width:0;}
+}
+
+@keyframes pipelineFlow{
+0%{box-shadow:0 0 0 transparent;}
+50%{box-shadow:0 0 20px #00f0ff;}
+100%{box-shadow:0 0 0 transparent;}
+}
